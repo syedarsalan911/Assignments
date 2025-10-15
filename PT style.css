@@ -1,0 +1,220 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f0e0d;
+    text-align: center;
+}
+
+h1 {
+    color: #d6d6d6;
+}
+
+
+table {
+    border-collapse: collapse;
+    margin: 10px auto;
+}
+
+
+td {
+    width: 45px;
+    height: 45px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #aaa;
+}
+
+
+table:first-of-type td:nth-child(1) {
+    background-color: #ffb3ba;
+}
+
+table:first-of-type td:nth-child(2) {
+    background-color: #ffdfba;
+}
+
+table:first-of-type td:nth-child(3) {
+    background-color: #ffffba;
+}
+
+table:first-of-type td:nth-child(4) {
+    background-color: #baffc9;
+}
+
+table:first-of-type td:nth-child(5) {
+    background-color: #bae1ff;
+}
+
+table:first-of-type td:nth-child(6) {
+    background-color: #e3baff;
+}
+
+table:first-of-type td:nth-child(7) {
+    background-color: #ffcba4;
+}
+
+table:first-of-type td:nth-child(8) {
+    background-color: #c6ffb3;
+}
+
+table:first-of-type td:nth-child(9) {
+    background-color: #b3ffff;
+}
+
+table:first-of-type td:nth-child(10) {
+    background-color: #ffb3ec;
+}
+
+table:first-of-type td:nth-child(11) {
+    background-color: #ffd6a5;
+}
+
+table:first-of-type td:nth-child(12) {
+    background-color: #caffbf;
+}
+
+table:first-of-type td:nth-child(13) {
+    background-color: #9bf6ff;
+}
+
+table:first-of-type td:nth-child(14) {
+    background-color: #a0c4ff;
+}
+
+table:first-of-type td:nth-child(15) {
+    background-color: #bdb2ff;
+}
+
+table:first-of-type td:nth-child(16) {
+    background-color: #ffc6ff;
+}
+
+table:first-of-type td:nth-child(17) {
+    background-color: #fffffc;
+}
+
+table:first-of-type td:nth-child(18) {
+    background-color: #ffadad;
+}
+
+
+table:nth-of-type(2) td:nth-child(1) {
+    background-color: #ffadad;
+}
+
+table:nth-of-type(2) td:nth-child(2) {
+    background-color: #ffd6a5;
+}
+
+table:nth-of-type(2) td:nth-child(3) {
+    background-color: #fdffb6;
+}
+
+table:nth-of-type(2) td:nth-child(4) {
+    background-color: #caffbf;
+}
+
+table:nth-of-type(2) td:nth-child(5) {
+    background-color: #9bf6ff;
+}
+
+table:nth-of-type(2) td:nth-child(6) {
+    background-color: #a0c4ff;
+}
+
+table:nth-of-type(2) td:nth-child(7) {
+    background-color: #bdb2ff;
+}
+
+table:nth-of-type(2) td:nth-child(8) {
+    background-color: #ffc6ff;
+}
+
+table:nth-of-type(2) td:nth-child(9) {
+    background-color: #ffb3ba;
+}
+
+table:nth-of-type(2) td:nth-child(10) {
+    background-color: #ffdfba;
+}
+
+table:nth-of-type(2) td:nth-child(11) {
+    background-color: #ffffba;
+}
+
+table:nth-of-type(2) td:nth-child(12) {
+    background-color: #baffc9;
+}
+
+table:nth-of-type(2) td:nth-child(13) {
+    background-color: #bae1ff;
+}
+
+table:nth-of-type(2) td:nth-child(14) {
+    background-color: #e3baff;
+}
+
+table:nth-of-type(2) td:nth-child(15) {
+    background-color: #ffcba4;
+}
+
+
+table:nth-of-type(3) td:nth-child(1) {
+    background-color: #ffb5e8;
+}
+
+table:nth-of-type(3) td:nth-child(2) {
+    background-color: #b28dff;
+}
+
+table:nth-of-type(3) td:nth-child(3) {
+    background-color: #aff8db;
+}
+
+table:nth-of-type(3) td:nth-child(4) {
+    background-color: #f6a6ff;
+}
+
+table:nth-of-type(3) td:nth-child(5) {
+    background-color: #ffabab;
+}
+
+table:nth-of-type(3) td:nth-child(6) {
+    background-color: #ffd3b6;
+}
+
+table:nth-of-type(3) td:nth-child(7) {
+    background-color: #fdffb6;
+}
+
+table:nth-of-type(3) td:nth-child(8) {
+    background-color: #caffbf;
+}
+
+table:nth-of-type(3) td:nth-child(9) {
+    background-color: #9bf6ff;
+}
+
+table:nth-of-type(3) td:nth-child(10) {
+    background-color: #a0c4ff;
+}
+
+table:nth-of-type(3) td:nth-child(11) {
+    background-color: #bdb2ff;
+}
+
+table:nth-of-type(3) td:nth-child(12) {
+    background-color: #ffc6ff;
+}
+
+table:nth-of-type(3) td:nth-child(13) {
+    background-color: #fffffc;
+}
+
+table:nth-of-type(3) td:nth-child(14) {
+    background-color: #ffadad;
+}
+
+table:nth-of-type(3) td:nth-child(15) {
+    background-color: #ffd6a5;
+}
